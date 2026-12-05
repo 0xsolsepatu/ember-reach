@@ -1,0 +1,31 @@
+/* Ember Reach: page chrome around the game canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  height: 100%;
+  overflow: hidden;
+}
+
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  background: #05070f;
+}
+
+#fallback {
+  display: none;
+  color: #cfd8ff;
+  font: 16px/1.5 system-ui, sans-serif;
+  text-align: center;
+  padding: 2em;
+}
